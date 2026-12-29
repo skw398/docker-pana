@@ -40,7 +40,7 @@ the exit code is non-zero unless the package scores the maximum.
 | --- | --- |
 | Dart | 3.14.0 |
 | Flutter | 3.50.0 |
-| pana | 0.23.19 |
+| pana | 0.23.20 |
 | dartdoc | 9.0.11 |
 | WebP | 1.3.2 |
 

@@ -56,8 +56,8 @@ RUN curl --fail --location --retry 3 \
 COPY --chown=pana:pana runtime/ /opt/pana/
 RUN dart pub get --enforce-lockfile \
     && dart compile exe --packages=.dart_tool/package_config.json \
-        "$PUB_CACHE/hosted/pub.dev/pana-0.23.19/bin/pana.dart" -o bin/pana \
-    && cp -R "$PUB_CACHE/hosted/pub.dev/pana-0.23.19/lib/src/third_party/spdx/licenses" /opt/pana/licenses
+        "$PUB_CACHE/hosted/pub.dev/pana-0.23.20/bin/pana.dart" -o bin/pana \
+    && cp -R "$PUB_CACHE/hosted/pub.dev/pana-0.23.20/lib/src/third_party/spdx/licenses" /opt/pana/licenses
 
 RUN dart pub unpack dartdoc:9.0.11 --output /opt \
     && mv /opt/dartdoc-9.0.11 /opt/dartdoc && cd /opt/dartdoc \
@@ -76,7 +76,7 @@ LABEL org.opencontainers.image.title="docker-pana" \
     dev.docker-pana.upstream.repository="https://github.com/dart-lang/pub-dev" \
     dev.docker-pana.dart="3.14.0" \
     dev.docker-pana.flutter="3.50.0" \
-    dev.docker-pana.pana="0.23.19" \
+    dev.docker-pana.pana="0.23.20" \
     dev.docker-pana.dartdoc="9.0.11" \
     dev.docker-pana.webp="1.3.2"
 
